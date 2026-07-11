@@ -15,4 +15,8 @@ Based in China with direct access to local supplier platforms (1688, JD, etc.), 
 
 ---
 
+## Sample Research
+
+- [Servo Motor Comparison: 1688 vs Global Suppliers](./servo-motor-comparison-1688-vs-global.md)
+
 *Open to freelance research inquiries — contact: alexk.crease368@passinbox.com*
